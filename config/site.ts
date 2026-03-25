@@ -2,6 +2,7 @@
 export const siteConfig = {
   name: "ToolSite",               // AGENT: 站点名称
   domain: "https://example.com",  // AGENT: 站点域名（无尾斜杠）
+  url: "https://example.com",     // AGENT: 站点 URL（同 domain，供组件引用）
   description: "Free online tools for everyone.", // AGENT: 站点描述
   locale: "en",
   twitterHandle: "",              // AGENT: 可选
